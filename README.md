@@ -1,11 +1,6 @@
-# Шаблон лабораторной работы
+# Лабораторная работа №2. Субтитры
 
 Текущий статус тестирования GitHub Actions: [![CI/CD](../../actions/workflows/classroom.yml/badge.svg?branch=main&event=workflow_dispatch)](../../actions/workflows/classroom.yml).
-
-> [!NOTE]
-> При создании новой лабораторной работы необходимо в первую очередь обратить внимание на `TODO` в [`classroom.yml`](.github/workflows/classroom.yml):
-> 1. выбрать название
-> 2. выбрать Workflow из приватного репозитория
 
 ## Структура проекта
 

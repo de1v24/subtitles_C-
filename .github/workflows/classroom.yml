@@ -1,5 +1,5 @@
 name: CI/CD
-run-name: Template task testing (by @${{ github.actor }}) # TODO: Rename task.
+run-name: Subtitles task testing (by @${{ github.actor }})
 
 on:
   create:
@@ -11,5 +11,5 @@ jobs:
     with:
       student_url: ${{ github.repository }}
       student_ref: ${{ github.sha }}
-    uses: se-c-cpp-prog/private-tools/.github/workflows/template.yml@main # TODO: Select YML.
+    uses: se-c-cpp-prog/private-tools/.github/workflows/subtitles.yml@main
     secrets: inherit
