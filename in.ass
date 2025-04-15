@@ -1,0 +1,11 @@
+[Script Info]
+Title: Converted Subtitles
+
+[Styles]
+Format: Name, Fontname, Fontsize
+Style: Default,Arial,20
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,00:00:01,000,00:00:02,000,Default,,0,0,0,,Hello, World!
+Dialogue: 0,00:00:03,000,00:00:04,000,Default,,0,0,0,,This is a test.
